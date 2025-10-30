@@ -1,0 +1,5 @@
+{
+  "name": "Copy of Water Heater Sizing Calculator",
+  "description": "A white-label web app for plumbers to help customers determine the correct size for a new tank-style water heater based on their household needs and climate zone.",
+  "requestFramePermissions": []
+}
